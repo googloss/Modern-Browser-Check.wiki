@@ -1,1 +1,1 @@
-Welcome to the Modern-Browser-Check wiki!
+Planned for v1.0.0
