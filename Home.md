@@ -1,1 +1,1 @@
-Planned for v1.0.0
+We have released the first page for 1.0.0!
